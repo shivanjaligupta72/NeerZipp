@@ -1,0 +1,11 @@
+.category-circle {
+  width: 90px;
+  height: 90px;
+  background: #eef5ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+ 
+}
